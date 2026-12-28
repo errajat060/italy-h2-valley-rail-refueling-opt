@@ -10,6 +10,13 @@
 
 A synthetic, reproducible hourly hydrogen-production and storage dispatch model, with a draft [paper](paper/paper.md). **This is not a calibrated Italian project, engineering design, investment appraisal, or empirical validation.** The data and all reported outcomes are illustrative.
 
+## Energy-modeling skills demonstrated
+
+- Hydrogen production, storage, and rail/bus demand balancing with explicit units and assumptions.
+- Linear and mixed-integer optimization with Python/SciPy and GAMS, with limited objective cross-checks.
+- Reproducible scenarios, automated tests, interactive Jupyter notebooks, and Matplotlib/Plotly visualizations.
+- MATLAB LP formulation and technical writing that separates synthetic results from verified evidence.
+
 The Binder link points to the package branch, not `main`; after opening, run all notebook cells. Binder requires a public repository and an available mybinder.org service. Sessions are temporary: download files before closing. Changing the branch name requires updating the link.
 
 ## Run locally
