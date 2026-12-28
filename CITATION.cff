@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this illustrative model, please cite this repository."
+title: "Illustrative Hydrogen Valley Rail and Bus Refueling Dispatch"
+authors:
+  - family-names: Kumar
+    given-names: Rajat
+    orcid: "https://orcid.org/0009-0009-8115-8099"
+repository-code: "https://github.com/errajat060/italy-h2-valley-rail-refueling-opt"
+license: MIT
+abstract: "A synthetic-data hourly hydrogen production and storage dispatch model for rail and bus refueling."

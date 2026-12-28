@@ -1,0 +1,52 @@
+# Illustrative Hydrogen Valley rail and bus refueling
+
+A synthetic, reproducible hourly hydrogen-production and storage dispatch model, with a draft [paper](paper/paper.md). **This is not a calibrated Italian project, engineering design, investment appraisal, or empirical validation.** The data and all reported outcomes are illustrative.
+
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/errajat060-hydrogen-valley-paper?urlpath=lab%2Ftree%2Findex.ipynb)
+
+The Binder link points to the package branch, not `main`; after opening, run all notebook cells. Binder requires a public repository and an available mybinder.org service. Sessions are temporary: download files before closing. Changing the branch name requires updating the link.
+
+## Run locally
+
+Python 3.11 is specified for Binder. Create a virtual environment and install the open-source dependencies:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python3 src/solve_dispatch.py
+python3 src/run_scenarios.py
+python3 -m unittest discover -s tests -v
+jupyter lab index.ipynb
+```
+
+The default solver writes `outputs/dispatch.csv`, `outputs/dispatch.png` (Matplotlib), and `outputs/dispatch.html` (self-contained interactive Plotly chart). Outputs are generated locally and ignored by Git. Run `python3 src/solve_dispatch.py --help` for alternative CSV input and output paths. The CSV schema is illustrated by `data/illustrative_day.csv`; inputs must represent consecutive one-hour intervals. All demand must be served, and a non-optimal or infeasible solve raises an error rather than producing a misleading result.
+
+The LP minimizes grid energy purchases plus a per-kg production operating charge. It allocates free, limited renewable electricity, dispatches electrolysis, and tracks inventory. Production and both demands are kilograms per hour-long interval; electricity is kWh per interval, so the numerical production limit is 30 kg/h. No sales, shortages, grid capacity, compression, transport, network constraints, storage losses, startup costs, degradation, capital costs, taxes, emissions, or reserve requirements are modeled. Storage is inventory at the **end** of each hour; initial and final inventories are equal. Energy must be available in the hour of production.
+
+## Assumptions & Verification
+
+| Input or claim | Value | Verification status |
+|---|---:|---|
+| Italian rail policy context | 2023 allocation of EUR 276 million to renewable hydrogen facilities and EUR 24 million to trains | **Source-verified policy context**, not proof facilities were completed or this case represents them: [Italian ministry](https://www.mit.gov.it/comunicazione/news/trasporto-ferroviario-assegnati-300-milioni-per-realizzazione-impianti-per). |
+| Rail and bus demand profiles | 349 kg total/day | **Synthetic, unverified for Italy**; constructed for demonstration. |
+| Renewable profile and grid prices | 10,500 kWh available; EUR 0.08–0.25/kWh | **Synthetic, unverified for Italy**; no provenance as market or plant data. Renewable electricity is assigned zero marginal cost. |
+| Electrolyzer electricity input | 50 kWh/kg | **Illustrative, unverified for Italy**; excludes separately modeled compression. |
+| Production and storage capacities | 30 kg/h and 150 kg; initial/final 100 kg | **Illustrative, unverified for Italy**; not equipment specifications. |
+| Variable production charge | EUR 0.30/kg | **Illustrative, unverified for Italy**; additional to grid electricity. |
+| Hydrogen heating values | LHV 33.3; HHV 39.4 kWh/kg | Approximate physical reference values, [National Academies](https://www.nationalacademies.org/read/10922/page/240); neither is a direct model input. |
+| Python solution | HiGHS linear programming via SciPy | Numerically checked in the included tests; results are not an independent field validation. |
+
+`models/dispatch.m` mirrors the Python LP and reads the CSV; it needs MATLAB Optimization Toolbox. `models/dispatch.gms` is a standalone LP/MILP **stub** with different synthetic constant inputs; its optional MILP adds a 5 kg/h minimum output while on. GAMS and MATLAB are proprietary and not required for the open-source Python workflow. Neither implementation has been executed or cross-validated here; compare against Python using identical inputs and a licensed solver before relying on them.
+
+## Paper, attribution, and DOI
+
+The paper is a draft with no assigned DOI. Review author and ORCID details in [CREDITS.md](CREDITS.md) and [CITATION.cff](CITATION.cff), verify all assumptions and references, and obtain author approval. A DOI requires an actual deposit with an appropriate repository or publisher and explicit approval before final minting; this package makes no deposit. See [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
+
+## Manual Excel / Word / PowerPoint steps
+
+- **Excel:** open `outputs/dispatch.csv` in Excel, check numeric columns and units, then save an `.xlsx` copy and make any desired charts.
+- **Word:** import or paste `paper/paper.md` into Word, convert the headings/equations and references to the target template, insert `outputs/dispatch.png`, and review the author list and formatting before saving `.docx`.
+- **PowerPoint:** create slides from the paper's background, assumptions, method, results and limitations; insert `outputs/dispatch.png` and cite the sources on the relevant slides, then save `.pptx`.
+
+No Excel, Word or PowerPoint file is generated by the model.
