@@ -11,7 +11,8 @@ class SiteTests(unittest.TestCase):
             build_site(Path(tmp))
             html = (Path(tmp) / "index.html").read_text(encoding="utf-8")
             for value in ("Synthetic example", "770.70", "1,332.70", "2,288.70",
-                          "Zero storage", "Infeasible", "Plotly.addFrames", '"Play"', '"Pause"'):
+                          "Zero storage", "Infeasible", "Plotly.addFrames", '"Play"', '"Pause"',
+                          'rel="icon"', "TUTORIAL.md", "0009-0009-8115-8099"):
                 self.assertTrue(value in html, f"Missing page content: {value}")
 
 

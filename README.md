@@ -13,6 +13,8 @@
 
 A synthetic, reproducible hourly hydrogen-production and storage dispatch model, with a draft [paper](paper/paper.md). **This is not a calibrated Italian project, engineering design, investment appraisal, or empirical validation.** The data and all reported outcomes are illustrative.
 
+New to the project? Follow the [hands-on tutorial](TUTORIAL.md) for runnable code, scenarios, and charts.
+
 ## Energy-modeling skills demonstrated
 
 - Hydrogen production, storage, and rail/bus demand balancing with explicit units and assumptions.

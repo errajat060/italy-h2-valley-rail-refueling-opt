@@ -88,6 +88,7 @@ def build_site(destination: Path) -> None:
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hydrogen Valley | Illustrative dispatch</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230a3b36'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='30' font-family='sans-serif' fill='%23d8f78a'%3EH%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Explore an illustrative hydrogen production, storage and refueling model.">
 <style>
 :root{{--ink:#102d2b;--muted:#54706c;--green:#006f5c;--line:#dce7e1;--lime:#d8f78a}}
@@ -151,6 +152,7 @@ gap:.7rem;padding:1.5rem 0 2.5rem;border-top:1px solid var(--line);color:var(--m
 <h1>Hydrogen Valley, <span>hour by hour.</span></h1>
 <p class="intro">Explore an illustrative optimization of hydrogen production, storage, and refueling.</p>
 <nav class="links" aria-label="Project links"><a href="#dispatch">Explore the model ↓</a>
+<a href="{REPOSITORY}/blob/{BRANCH}/TUTORIAL.md">Open the tutorial ↗</a>
 <a href="{REPOSITORY}/blob/{BRANCH}/paper/paper.md">Read the draft paper ↗</a>
 <a href="{REPOSITORY}/tree/{BRANCH}">Explore the source ↗</a>
 <a href="https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/{BRANCH}?urlpath=lab%2Ftree%2Findex.ipynb">Launch Binder ↗</a></nav>
@@ -176,6 +178,10 @@ The reduced-storage case also changes initial and final inventory. These are not
 <div><p>Python, NumPy, pandas, SciPy/HiGHS, Matplotlib, Plotly, Jupyter and Binder support the open workflow.
 GAMS and MATLAB are optional proprietary tools; the MATLAB Optimization Toolbox was unavailable during verification.
 The Simulink and Simscape products were not installed or used. See the repository for detailed validation limits.</p>
+<p>Author attribution to confirm: Rajat Kumar. ORCID supplied:
+<a href="https://orcid.org/0009-0009-8115-8099">0009-0009-8115-8099</a>.
+See the <a href="{REPOSITORY}/blob/{BRANCH}/paper/paper.md#references">paper references</a> and
+<a href="{REPOSITORY}/blob/{BRANCH}/CITATION.cff">citation metadata</a>.</p>
 <p>Original repository material is available under the <a href="{REPOSITORY}/blob/{BRANCH}/LICENSE">MIT license</a>.
 No DOI has been assigned.</p></div></section></div>
 <footer><span>Hydrogen Valley · illustrative research</span><a href="{REPOSITORY}/tree/{BRANCH}">View project on GitHub ↗</a></footer>
