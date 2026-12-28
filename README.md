@@ -1,6 +1,9 @@
 # Illustrative Hydrogen Valley rail and bus refueling
 
+![Hydrogen Valley: illustrative rail and bus dispatch](assets/hydrogen-valley-cover.svg)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Website: interactive](https://img.shields.io/badge/website-interactive-08725f.svg)](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/)
 [![Binder: launch notebook](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/errajat060-hydrogen-valley-paper?urlpath=lab%2Ftree%2Findex.ipynb)
 [![Python: 3.11 on Binder](https://img.shields.io/badge/Binder%20Python-3.11-blue.svg)](runtime.txt)
 [![Model: linear program](https://img.shields.io/badge/model-linear%20program-teal.svg)](src/solve_dispatch.py)
@@ -16,6 +19,12 @@ A synthetic, reproducible hourly hydrogen-production and storage dispatch model,
 - Linear and mixed-integer optimization with Python/SciPy and GAMS, with limited objective cross-checks.
 - Reproducible scenarios, automated tests, interactive Jupyter notebooks, and Matplotlib/Plotly visualizations.
 - MATLAB LP formulation and technical writing that separates synthetic results from verified evidence.
+
+## Interactive project page
+
+Visit the [interactive project page](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/) or run `python3 src/build_site.py` to generate `public/index.html` locally. The page contains a self-contained animated visualization and five computed scenarios. Generated files are not committed. `.github/workflows/pages.yml` builds and deploys this page on pushes to the package branch through GitHub Pages. If the branch changes or the package is merged, update the workflow trigger and links.
+
+The workflow uses Python, NumPy, pandas, SciPy/HiGHS, Plotly, Matplotlib, Jupyter and Binder. GAMS and MATLAB are optional proprietary tools. Simulink, Simscape and MATLAB Optimization Toolbox were not installed or used. Other open-source energy-modeling frameworks such as [PyPSA](https://docs.pypsa.org/) and [oemof.solph](https://oemof-solph.readthedocs.io/en/) are potential extensions, not dependencies or claimed results of this project.
 
 The Binder link points to the package branch, not `main`; after opening, run all notebook cells. Binder requires a public repository and an available mybinder.org service. Sessions are temporary: download files before closing. Changing the branch name requires updating the link.
 
