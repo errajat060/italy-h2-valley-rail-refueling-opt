@@ -18,7 +18,7 @@ The contribution is a small, transparent, reproducible teaching and exploratory 
 
 ## 2. Methods
 
-For each hourly interval `t`, let `p_t` denote hydrogen production (kg), `g_t` grid electricity (kWh), `r_t` renewable electricity used (kWh), `s_t` end-of-hour hydrogen inventory (kg), and `d_t` rail plus bus demand (kg). Hourly electricity price is `c_t` (EUR/kWh). With specific electricity input `e` (kWh/kg) and other variable production cost `v` (EUR/kg), the LP minimizes `sum_t(c_t g_t + v p_t)` subject to:
+For each hourly interval `t = 1, ..., T`, let `p_t` denote hydrogen production (kg), `g_t` grid electricity (kWh), `r_t` renewable electricity used (kWh), `s_t` end-of-hour hydrogen inventory (kg), and `d_t` rail plus bus demand (kg). Hourly electricity price is `c_t` (EUR/kWh). With specific electricity input `e` (kWh/kg) and other variable production cost `v` (EUR/kg), the LP minimizes `sum_t(c_t g_t + v p_t)` subject to:
 
 ```text
 g_t + r_t = e p_t
