@@ -1,8 +1,14 @@
 # Illustrative Hydrogen Valley rail and bus refueling
 
-A synthetic, reproducible hourly hydrogen-production and storage dispatch model, with a draft [paper](paper/paper.md). **This is not a calibrated Italian project, engineering design, investment appraisal, or empirical validation.** The data and all reported outcomes are illustrative.
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Binder: launch notebook](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/errajat060-hydrogen-valley-paper?urlpath=lab%2Ftree%2Findex.ipynb)
+[![Python: 3.11 on Binder](https://img.shields.io/badge/Binder%20Python-3.11-blue.svg)](runtime.txt)
+[![Model: linear program](https://img.shields.io/badge/model-linear%20program-teal.svg)](src/solve_dispatch.py)
+[![Data: synthetic](https://img.shields.io/badge/data-synthetic-orange.svg)](data/illustrative_day.csv)
+[![Paper: draft](https://img.shields.io/badge/paper-draft-lightgrey.svg)](paper/paper.md)
+[![DOI: not assigned](https://img.shields.io/badge/DOI-not%20assigned-lightgrey.svg)](paper/paper.md)
 
-[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/errajat060-hydrogen-valley-paper?urlpath=lab%2Ftree%2Findex.ipynb)
+A synthetic, reproducible hourly hydrogen-production and storage dispatch model, with a draft [paper](paper/paper.md). **This is not a calibrated Italian project, engineering design, investment appraisal, or empirical validation.** The data and all reported outcomes are illustrative.
 
 The Binder link points to the package branch, not `main`; after opening, run all notebook cells. Binder requires a public repository and an available mybinder.org service. Sessions are temporary: download files before closing. Changing the branch name requires updating the link.
 
