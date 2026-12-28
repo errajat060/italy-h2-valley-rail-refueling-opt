@@ -33,8 +33,12 @@ Model dispatch_lp /objective, energy_balance, hydrogen_balance, terminal/;
 Model dispatch_milp /objective, energy_balance, hydrogen_balance, terminal, on_upper, on_lower/;
 $ifthenI %mode% == lp
 solve dispatch_lp using lp minimizing total_cost;
+abort$(dispatch_lp.solvestat <> 1 or dispatch_lp.modelstat <> 1)
+    'LP did not solve to proven optimality', dispatch_lp.solvestat, dispatch_lp.modelstat;
 $elseifI %mode% == milp
 solve dispatch_milp using mip minimizing total_cost;
+abort$(dispatch_milp.solvestat <> 1 or dispatch_milp.modelstat <> 1)
+    'MILP did not solve to proven optimality', dispatch_milp.solvestat, dispatch_milp.modelstat;
 $else
 $abort 'Use --mode=lp or --mode=milp'
 $endif
