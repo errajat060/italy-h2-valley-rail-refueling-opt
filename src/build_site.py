@@ -120,6 +120,10 @@ border:1px solid #b9d8c577;border-radius:99px;padding:.8rem 1.2rem;font-size:.88
 .links a:first-child{{background:var(--lime);color:#12362c;border-color:var(--lime)}} .links a:hover{{transform:translateY(-2px)}}
 .hero-foot{{display:flex;gap:1rem;align-items:center;color:#c2d8ca;font-size:.72rem;letter-spacing:.13em;
 text-transform:uppercase;margin-top:3rem}} .hero-foot::before{{content:"";width:2.5rem;height:1px;background:#b9d8c5}}
+.status-list{{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.6rem}} .status-list a,.status-list span{{
+display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .7rem;border:1px solid #b9d8c55c;
+border-radius:99px;color:#e0f1e9;font-size:.72rem;font-weight:650;text-decoration:none}}
+.status-list a:hover{{border-color:var(--lime);color:var(--lime)}} .status-list strong{{color:var(--lime)}}
 .content{{padding:clamp(3rem,7vw,6rem) clamp(.4rem,3vw,2rem)}} .section-label{{color:var(--green)}}
 .section-heading{{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2rem}}
 .section-heading p{{color:var(--muted);max-width:30rem;margin:0}} .metrics{{display:grid;grid-template-columns:repeat(3,1fr);
@@ -156,6 +160,14 @@ gap:.7rem;padding:1.5rem 0 2.5rem;border-top:1px solid var(--line);color:var(--m
 <a href="{REPOSITORY}/blob/{BRANCH}/paper/paper.md">Read the draft paper ↗</a>
 <a href="{REPOSITORY}/tree/{BRANCH}">Explore the source ↗</a>
 <a href="https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/{BRANCH}?urlpath=lab%2Ftree%2Findex.ipynb">Launch Binder ↗</a></nav>
+<div class="status-list" aria-label="Project status">
+<a href="{REPOSITORY}/actions/workflows/pages.yml"><strong>Pages</strong> deployment status ↗</a>
+<a href="{REPOSITORY}/tree/{BRANCH}/tests"><strong>Tests</strong> included ↗</a>
+<a href="{REPOSITORY}/blob/{BRANCH}/CITATION.cff"><strong>Cite</strong> this project ↗</a>
+<a href="{REPOSITORY}/blob/{BRANCH}/paper/paper.md"><strong>Paper</strong> draft ↗</a>
+<span><strong>DOI</strong> not assigned</span>
+<a href="https://orcid.org/0009-0009-8115-8099"><strong>ORCID</strong> 0009-0009-8115-8099 ↗</a>
+</div>
 <p class="notice"><strong>Synthetic example:</strong> not measured Italian data, an investment recommendation,
 or an empirically validated design.</p><div class="hero-foot">A reproducible, illustrative study</div></div></header>
 <div class="content"><section id="dispatch"><div class="section-heading"><div><div class="section-label">01 / The baseline</div>
