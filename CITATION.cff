@@ -8,3 +8,4 @@ authors:
 repository-code: "https://github.com/errajat060/italy-h2-valley-rail-refueling-opt"
 license: MIT
 abstract: "A synthetic-data hourly hydrogen production and storage dispatch model for rail and bus refueling."
+date-released: 2026-12-28
