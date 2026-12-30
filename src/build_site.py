@@ -159,7 +159,8 @@ gap:.7rem;padding:1.5rem 0 2.5rem;border-top:1px solid var(--line);color:var(--m
 <a href="{REPOSITORY}/blob/{BRANCH}/TUTORIAL.md">Open the tutorial ↗</a>
 <a href="{REPOSITORY}/blob/{BRANCH}/paper/paper.md">Read the draft paper ↗</a>
 <a href="{REPOSITORY}/tree/{BRANCH}">Explore the source ↗</a>
-<a href="https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/{BRANCH}?urlpath=lab%2Ftree%2Findex.ipynb">Launch Binder ↗</a></nav>
+<a href="https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/{BRANCH}?urlpath=lab%2Ftree%2Findex.ipynb">Launch Binder ↗</a>
+<a href="https://errajat060.github.io/energy-modelling-projects/">All 14 projects ↗</a></nav>
 <div class="status-list" aria-label="Project status">
 <a href="{REPOSITORY}/actions/workflows/pages.yml"><strong>Page</strong> build check ↗</a>
 <a href="{REPOSITORY}/tree/{BRANCH}/tests"><strong>Tests</strong> included ↗</a>
