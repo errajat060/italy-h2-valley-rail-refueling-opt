@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.solve_dispatch import DEFAULT_INPUT, solve_dispatch
 
 REPOSITORY = "https://github.com/errajat060/italy-h2-valley-rail-refueling-opt"
-BRANCH = "errajat060-hydrogen-valley-paper"
+BRANCH = "main"
 
 
 def build_site(destination: Path) -> None:

@@ -6,7 +6,7 @@ engineering design, or investment recommendation. The [paper](paper/paper.md)
 is a draft; no DOI has been assigned.
 
 **Citing this work:** Kumar, Rajat. *Illustrative Hydrogen Valley Rail and Bus
-Refueling Dispatch*. [Source repository](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/tree/errajat060-hydrogen-valley-paper).
+Refueling Dispatch*. [Source repository](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/tree/main).
 ORCID supplied: [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099).
 Authorship should be confirmed before submission. The paper's
 [reference list](paper/paper.md#references) identifies its external sources.
@@ -24,7 +24,7 @@ measures hydrogen.
 
 ## 1. Start without installing
 
-Open the [interactive notebook on Binder](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/errajat060-hydrogen-valley-paper?urlpath=lab%2Ftree%2Findex.ipynb).
+Open the [interactive notebook on Binder](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/main?urlpath=lab%2Ftree%2Findex.ipynb).
 In JupyterLab, choose **Run → Run All Cells**. Binder sessions are temporary;
 download any files you want to keep. Availability and startup time depend on
 the public Binder service.
@@ -41,7 +41,7 @@ with `.venv\Scripts\activate` instead of `source .venv/bin/activate`.
 Python 3.11 is used on Binder.
 
 ```sh
-git clone --branch errajat060-hydrogen-valley-paper https://github.com/errajat060/italy-h2-valley-rail-refueling-opt.git
+git clone --branch main https://github.com/errajat060/italy-h2-valley-rail-refueling-opt.git
 cd italy-h2-valley-rail-refueling-opt
 python3 -m venv .venv
 source .venv/bin/activate

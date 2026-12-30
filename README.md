@@ -1,16 +1,19 @@
 # Illustrative Hydrogen Valley rail and bus refueling
 
+**Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
+
+**Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
+
 ![Hydrogen Valley: illustrative rail and bus dispatch](assets/hydrogen-valley-cover.svg)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Pages deployment](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/pages.yml/badge.svg?branch=errajat060-hydrogen-valley-paper)](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/pages.yml)
+[![Tests](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml)
 [![Website: interactive](https://img.shields.io/badge/website-interactive-08725f.svg)](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/)
 [![ORCID: 0009-0009-8115-8099](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
-[![Binder: launch notebook](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/errajat060-hydrogen-valley-paper?urlpath=lab%2Ftree%2Findex.ipynb)
+[![Binder: launch notebook](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/main?urlpath=lab%2Ftree%2Findex.ipynb)
 [![Python: 3.11 on Binder](https://img.shields.io/badge/Binder%20Python-3.11-blue.svg)](runtime.txt)
 [![Model: linear program](https://img.shields.io/badge/model-linear%20program-teal.svg)](src/solve_dispatch.py)
 [![Solver: SciPy / HiGHS](https://img.shields.io/badge/solver-SciPy%20%2F%20HiGHS-4c72b0.svg)](src/solve_dispatch.py)
-[![Tests: included](https://img.shields.io/badge/tests-included-4c72b0.svg)](tests/)
 [![Citation: CFF](https://img.shields.io/badge/citation-CFF-7d54b3.svg)](CITATION.cff)
 [![Scenarios: reproducible](https://img.shields.io/badge/scenarios-reproducible-08725f.svg)](src/run_scenarios.py)
 [![Data: synthetic](https://img.shields.io/badge/data-synthetic-orange.svg)](data/illustrative_day.csv)
@@ -18,6 +21,17 @@
 [![DOI: not assigned](https://img.shields.io/badge/DOI-not%20assigned-lightgrey.svg)](paper/paper.md)
 
 A synthetic, reproducible hourly hydrogen-production and storage dispatch model, with a draft [paper](paper/paper.md). **This is not a calibrated Italian project, engineering design, investment appraisal, or empirical validation.** The data and all reported outcomes are illustrative.
+
+## Results of the example
+
+One day, 349 kg of hydrogen for trains and buses:
+
+| Scenario | Operating cost, EUR per day | Grid power, kWh |
+|---|---:|---:|
+| Base case, 150 kg tank | 770.70 | 6,950 |
+| 50 kg tank, start and end at 50 kg | 1,332.70 | 8,750 |
+| No renewable power | 2,288.70 | 17,450 |
+| No tank | not possible: the peak hour needs 35 kg, the plant makes 30 kg | |
 
 New to the project? Follow the [hands-on tutorial](TUTORIAL.md) for runnable code, scenarios, and charts.
 
@@ -30,11 +44,11 @@ New to the project? Follow the [hands-on tutorial](TUTORIAL.md) for runnable cod
 
 ## Interactive project page
 
-Visit the [interactive project page](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/) or run `python3 src/build_site.py` to generate `public/index.html` locally. The page contains a self-contained animated visualization and five computed scenarios. Generated files are not committed. `.github/workflows/pages.yml` builds and deploys this page on pushes to the package branch through GitHub Pages. If the branch changes or the package is merged, update the workflow trigger and links.
+Visit the [interactive project page](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/) or run `python3 src/build_site.py` to generate `public/index.html` locally. The page contains a self-contained animated visualization and five computed scenarios. Generated files are not committed. `.github/workflows/pages.yml` builds and deploys this page on pushes to `main` through GitHub Pages.
 
 The workflow uses Python, NumPy, pandas, SciPy/HiGHS, Plotly, Matplotlib, Jupyter and Binder. GAMS and MATLAB are optional proprietary tools. Simulink, Simscape and MATLAB Optimization Toolbox were not installed or used. Other open-source energy-modeling frameworks such as [PyPSA](https://docs.pypsa.org/) and [oemof.solph](https://oemof-solph.readthedocs.io/en/) are potential extensions, not dependencies or claimed results of this project.
 
-The Binder link points to the package branch, not `main`; after opening, run all notebook cells. Binder requires a public repository and an available mybinder.org service. Sessions are temporary: download files before closing. Changing the branch name requires updating the link.
+After opening the Binder link, run all notebook cells. Sessions are temporary, so download files before closing.
 
 ## Run locally
 

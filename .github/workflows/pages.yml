@@ -1,7 +1,7 @@
 name: Build and deploy illustrative page
 on:
   push:
-    branches: [errajat060-hydrogen-valley-paper]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,6 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   deploy:
+    if: github.event.repository.has_pages  # skipped until Pages is switched on in the settings
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
