@@ -83,7 +83,7 @@ The LP minimizes grid energy purchases plus a per-kg production operating charge
 
 ## Paper, attribution, and DOI
 
-The paper is a draft with no assigned DOI. Review author and ORCID details in [CREDITS.md](CREDITS.md) and [CITATION.cff](CITATION.cff), verify all assumptions and references, and obtain author approval. A DOI requires an actual deposit with an appropriate repository or publisher and explicit approval before final minting; this package makes no deposit. See [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
+The paper is a draft. It is not peer reviewed and has no DOI. [CREDITS.md](CREDITS.md) says who contributed what.
 
 ## Manual Excel / Word / PowerPoint steps
 
