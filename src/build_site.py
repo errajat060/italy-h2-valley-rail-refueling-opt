@@ -89,7 +89,7 @@ def build_site(destination: Path) -> None:
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hydrogen Valley | Illustrative dispatch</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230a3b36'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='30' font-family='sans-serif' fill='%23d8f78a'%3EH%3C/text%3E%3C/svg%3E">
-<meta name="description" content="Explore an illustrative hydrogen production, storage and refueling model.">
+<meta name="description" content="Explore an illustrative hydrogen production, storage and refueling model."><link rel="canonical" href="https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/"><meta property="og:type" content="article"><meta property="og:title" content="Hydrogen Valley | Illustrative dispatch"><meta property="og:description" content="Explore an illustrative hydrogen production, storage and refueling model."><meta property="og:url" content="https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/"><meta property="og:image" content="https://errajat060.github.io/energy-modelling-projects/preview.png"><meta name="twitter:card" content="summary_large_image">
 <style>
 :root{{--ink:#102d2b;--muted:#54706c;--green:#006f5c;--line:#dce7e1;--lime:#d8f78a}}
 *{{box-sizing:border-box}} html{{scroll-behavior:smooth;scroll-padding-top:1rem}}
