@@ -8,6 +8,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Tests](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml)
+[![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/)
 [![ORCID: 0009-0009-8115-8099](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Binder: launch notebook](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/main?urlpath=lab%2Ftree%2Findex.ipynb)
 [![Python: 3.11 on Binder](https://img.shields.io/badge/Binder%20Python-3.11-blue.svg)](runtime.txt)
@@ -42,7 +43,7 @@ New to the project? Follow the [hands-on tutorial](TUTORIAL.md) for runnable cod
 
 ## Interactive project page
 
-Run `python3 src/build_site.py` and open `public/index.html`. The page goes online when GitHub Pages is switched on for this repository. The page contains a self-contained animated visualization and five computed scenarios. Generated files are not committed. `.github/workflows/pages.yml` builds and deploys this page on pushes to `main` through GitHub Pages.
+Run `python3 src/build_site.py` and open `public/index.html`. The same page is [online](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/). It contains a self-contained animated visualization and five computed scenarios. Generated files are not committed. `.github/workflows/pages.yml` builds and deploys this page on pushes to `main` through GitHub Pages.
 
 The workflow uses Python, NumPy, pandas, SciPy/HiGHS, Plotly, Matplotlib, Jupyter and Binder. GAMS and MATLAB are optional proprietary tools. Simulink, Simscape and MATLAB Optimization Toolbox were not installed or used. Other open-source energy-modeling frameworks such as [PyPSA](https://docs.pypsa.org/) and [oemof.solph](https://oemof-solph.readthedocs.io/en/) are potential extensions, not dependencies or claimed results of this project.
 
