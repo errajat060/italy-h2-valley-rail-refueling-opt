@@ -29,7 +29,7 @@ In JupyterLab, choose **Run → Run All Cells**. Binder sessions are temporary;
 download any files you want to keep. Availability and startup time depend on
 the public Binder service.
 
-For a quick visual tour, open the [interactive project page](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/):
+For a quick visual tour, run `python3 src/build_site.py` and open `public/index.html`:
 select **Play** or move the hour slider, then compare the five cases below it.
 Try this: find an hour when production is different from demand. The difference
 changes the end-of-hour storage level.

@@ -8,13 +8,11 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Tests](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml)
-[![Website: interactive](https://img.shields.io/badge/website-interactive-08725f.svg)](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/)
 [![ORCID: 0009-0009-8115-8099](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Binder: launch notebook](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/main?urlpath=lab%2Ftree%2Findex.ipynb)
 [![Python: 3.11 on Binder](https://img.shields.io/badge/Binder%20Python-3.11-blue.svg)](runtime.txt)
 [![Model: linear program](https://img.shields.io/badge/model-linear%20program-teal.svg)](src/solve_dispatch.py)
 [![Solver: SciPy / HiGHS](https://img.shields.io/badge/solver-SciPy%20%2F%20HiGHS-4c72b0.svg)](src/solve_dispatch.py)
-[![Citation: CFF](https://img.shields.io/badge/citation-CFF-7d54b3.svg)](CITATION.cff)
 [![Scenarios: reproducible](https://img.shields.io/badge/scenarios-reproducible-08725f.svg)](src/run_scenarios.py)
 [![Data: synthetic](https://img.shields.io/badge/data-synthetic-orange.svg)](data/illustrative_day.csv)
 [![Paper: draft](https://img.shields.io/badge/paper-draft-lightgrey.svg)](paper/paper.md)
@@ -44,7 +42,7 @@ New to the project? Follow the [hands-on tutorial](TUTORIAL.md) for runnable cod
 
 ## Interactive project page
 
-Visit the [interactive project page](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/) or run `python3 src/build_site.py` to generate `public/index.html` locally. The page contains a self-contained animated visualization and five computed scenarios. Generated files are not committed. `.github/workflows/pages.yml` builds and deploys this page on pushes to `main` through GitHub Pages.
+Run `python3 src/build_site.py` and open `public/index.html`. The page goes online when GitHub Pages is switched on for this repository. The page contains a self-contained animated visualization and five computed scenarios. Generated files are not committed. `.github/workflows/pages.yml` builds and deploys this page on pushes to `main` through GitHub Pages.
 
 The workflow uses Python, NumPy, pandas, SciPy/HiGHS, Plotly, Matplotlib, Jupyter and Binder. GAMS and MATLAB are optional proprietary tools. Simulink, Simscape and MATLAB Optimization Toolbox were not installed or used. Other open-source energy-modeling frameworks such as [PyPSA](https://docs.pypsa.org/) and [oemof.solph](https://oemof-solph.readthedocs.io/en/) are potential extensions, not dependencies or claimed results of this project.
 
