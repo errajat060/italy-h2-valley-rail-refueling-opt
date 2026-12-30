@@ -1,8 +1,8 @@
 # Illustrative optimization of hydrogen production and storage for rail and bus refueling in an Italian policy context
 
-**Draft for author review — not peer reviewed. No DOI assigned.**
+**Draft, not peer reviewed, no DOI.**
 
-Rajat Kumar (author attribution and affiliation to be confirmed); ORCID supplied: [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099).
+Rajat Kumar, ORCID: [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099).
 
 ## Abstract
 

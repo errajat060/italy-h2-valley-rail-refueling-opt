@@ -7,8 +7,8 @@ is a draft; no DOI has been assigned.
 
 **Citing this work:** Kumar, Rajat. *Illustrative Hydrogen Valley Rail and Bus
 Refueling Dispatch*. [Source repository](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/tree/main).
-ORCID supplied: [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099).
-Authorship should be confirmed before submission. The paper's
+ORCID: [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099).
+The paper's
 [reference list](paper/paper.md#references) identifies its external sources.
 
 **New here?** Start with section 1: no installation or coding is needed. Then
