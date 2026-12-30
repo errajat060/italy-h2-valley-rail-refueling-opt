@@ -161,7 +161,7 @@ gap:.7rem;padding:1.5rem 0 2.5rem;border-top:1px solid var(--line);color:var(--m
 <a href="{REPOSITORY}/tree/{BRANCH}">Explore the source ↗</a>
 <a href="https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/{BRANCH}?urlpath=lab%2Ftree%2Findex.ipynb">Launch Binder ↗</a></nav>
 <div class="status-list" aria-label="Project status">
-<a href="{REPOSITORY}/actions/workflows/pages.yml"><strong>Pages</strong> deployment status ↗</a>
+<a href="{REPOSITORY}/actions/workflows/pages.yml"><strong>Page</strong> build check ↗</a>
 <a href="{REPOSITORY}/tree/{BRANCH}/tests"><strong>Tests</strong> included ↗</a>
 <a href="{REPOSITORY}/blob/{BRANCH}/CITATION.cff"><strong>Cite</strong> this project ↗</a>
 <a href="{REPOSITORY}/blob/{BRANCH}/paper/paper.md"><strong>Paper</strong> draft ↗</a>
