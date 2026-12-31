@@ -6,6 +6,10 @@
 
 ![Hydrogen Valley: illustrative rail and bus dispatch](assets/hydrogen-valley-cover.svg)
 
+<a href="https://errajat060.github.io/energy-modelling-projects/#watch-italy-h2-valley-rail-refueling-opt"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/italy-h2-valley-rail-refueling-opt.svg" width="560" alt="Moving drawing. The electrolyzer fills the tank all day. A train arrives and the tank empties quickly. The peak hour needs 35 kg, the plant makes 30. Then a bus comes. Without a tank this day would not work. The data are invented."></a>
+
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-italy-h2-valley-rail-refueling-opt)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Tests](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml)
 [![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/)
