@@ -9,6 +9,12 @@ import sys
 import pandas as pd
 import plotly.graph_objects as go
 import plotly.io as pio
+from plotly.offline import get_plotlyjs
+
+try:
+    from src import translate
+except ImportError:  # started as python src/build_site.py
+    import translate
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.solve_dispatch import DEFAULT_INPUT, solve_dispatch
@@ -83,7 +89,7 @@ def build_site(destination: Path) -> None:
                                                  "transition": {"duration": 0}}]}
                             for i in range(len(frame_data))]}],
     )
-    chart = pio.to_html(figure, include_plotlyjs=True, full_html=False,
+    chart = pio.to_html(figure, include_plotlyjs="directory", full_html=False,
                         auto_play=False, config={"displaylogo": False, "responsive": True})
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -191,7 +197,7 @@ The reduced-storage case also changes initial and final inventory. These are not
 <div><p>Python, NumPy, pandas, SciPy/HiGHS, Matplotlib, Plotly, Jupyter and Binder support the open workflow.
 GAMS and MATLAB are optional proprietary tools; the MATLAB Optimization Toolbox was unavailable during verification.
 The Simulink and Simscape products were not installed or used. See the repository for detailed validation limits.</p>
-<p>Author attribution to confirm: Rajat Kumar. ORCID supplied:
+<p>Author: Rajat Kumar. ORCID:
 <a href="https://orcid.org/0009-0009-8115-8099">0009-0009-8115-8099</a>.
 See the <a href="{REPOSITORY}/blob/{BRANCH}/paper/paper.md#references">paper references</a> and
 <a href="{REPOSITORY}/blob/{BRANCH}/CITATION.cff">citation metadata</a>.</p>
@@ -200,7 +206,8 @@ No DOI has been assigned.</p></div></section></div>
 <footer><span>Hydrogen Valley · illustrative research</span><a href="{REPOSITORY}/tree/{BRANCH}">View project on GitHub ↗</a></footer>
 </main></body></html>"""
     destination.mkdir(parents=True, exist_ok=True)
-    (destination / "index.html").write_text(page, encoding="utf-8")
+    (destination / "plotly.min.js").write_text(get_plotlyjs(), encoding="utf-8")
+    translate.write(page, "italy-h2-valley-rail-refueling-opt", destination)
 
 
 def main() -> None:

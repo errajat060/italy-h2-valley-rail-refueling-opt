@@ -10,6 +10,8 @@
 
 **[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-italy-h2-valley-rail-refueling-opt)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
 
+**Read this study on one page:** [English](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/) · [Deutsch](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/de/) · [Italiano](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/it/). The page can also read itself aloud.
+
 **A real project on this topic:** [H2iseO and TH2ICINO in northern Italy](https://errajat060.github.io/energy-modelling-projects/hub/#case-lombardy). It belongs to other companies. My case study has the published facts, sources and one calculation.
 
 **Solver check:** on 31 December 2026 I solved the GAMS model with the numbers of the published day again with CPLEX, HiGHS, CBC, SoPlex, CONOPT and IPOPT. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)

@@ -1,0 +1,330 @@
+{
+ "# / Compare the cases": [
+  "# / Fälle vergleichen",
+  "# / Confronto dei casi"
+ ],
+ "# / Open by design": [
+  "# / Offen gebaut",
+  "# / Aperto per scelta"
+ ],
+ "# / The baseline": [
+  "# / Der Grundfall",
+  "# / Il caso base"
+ ],
+ "# kWh": [
+  "=",
+  "="
+ ],
+ "# kg": [
+  "=",
+  "="
+ ],
+ "# kg storage; initial/final # kg": [
+  "Speicher # kg; Anfang/Ende # kg",
+  "Stoccaggio # kg; inizio/fine # kg"
+ ],
+ "#-#-#-# ↗": [
+  "=",
+  "="
+ ],
+ ". No DOI has been assigned.": [
+  ". Eine DOI ist nicht vergeben.",
+  ". Non è stato assegnato un DOI."
+ ],
+ ". See the": [
+  ". Siehe die",
+  ". Vedi i"
+ ],
+ "A closer look at how production and stored hydrogen meet rail and bus demand across # hourly intervals.": [
+  "So decken Erzeugung und gespeicherter Wasserstoff den Bedarf von Zug und Bus in # Stunden.",
+  "Come produzione e idrogeno conservato coprono la domanda di treni e bus in # ore."
+ ],
+ "A reproducible, illustrative study": [
+  "Eine nachrechenbare Beispielstudie",
+  "Uno studio di esempio riproducibile"
+ ],
+ "Across rail and bus demand": [
+  "Für Zug und Bus zusammen",
+  "Per treni e bus insieme"
+ ],
+ "All projects and case studies ↗": [
+  "Alle Projekte und Fallstudien ↗",
+  "Tutti i progetti e casi di studio ↗"
+ ],
+ "Author: Rajat Kumar. ORCID:": [
+  "Autor: Rajat Kumar. ORCID:",
+  "Autore: Rajat Kumar. ORCID:"
+ ],
+ "Baseline": [
+  "Grundfall",
+  "Caso base"
+ ],
+ "Case": [
+  "Fall",
+  "Caso"
+ ],
+ "Cite": [
+  "Zitieren:",
+  "Citare"
+ ],
+ "Costs exclude capital, compression, transport, and other expenses. The reduced-storage case also changes initial and final inventory. These are not market estimates.": [
+  "Die Kosten enthalten keine Investition, keine Verdichtung, keinen Transport und keine weiteren Ausgaben. Der Fall mit kleinerem Speicher ändert auch den Anfangs- und Endbestand. Es sind keine Marktschätzungen.",
+  "I costi non includono investimento, compressione, trasporto e altre spese. Il caso con meno stoccaggio cambia anche la scorta iniziale e finale. Non sono stime di mercato."
+ ],
+ "DOI": [
+  "=",
+  "="
+ ],
+ "Demand": [
+  "Bedarf",
+  "Domanda"
+ ],
+ "Dispatch": [
+  "Betriebsplan",
+  "Esercizio"
+ ],
+ "End-of-hour storage": [
+  "Speicher am Stundenende",
+  "Scorta a fine ora"
+ ],
+ "Explore an illustrative hydrogen production, storage and refueling model.": [
+  "Ein Beispielmodell für Erzeugung, Speicherung und Betankung mit Wasserstoff.",
+  "Un modello di esempio per produzione, stoccaggio e rifornimento di idrogeno."
+ ],
+ "Explore an illustrative optimization of hydrogen production, storage, and refueling.": [
+  "Eine Beispielrechnung, die Erzeugung, Speicherung und Betankung mit Wasserstoff optimiert.",
+  "Un esempio che ottimizza produzione, stoccaggio e rifornimento di idrogeno."
+ ],
+ "Explore the model ↓": [
+  "Zum Modell ↓",
+  "Al modello ↓"
+ ],
+ "Explore the source ↗": [
+  "Zum Quellcode ↗",
+  "Al codice sorgente ↗"
+ ],
+ "Five model cases": [
+  "Fünf Fälle im Modell",
+  "Cinque casi nel modello"
+ ],
+ "Follow the flow": [
+  "Folgen Sie dem Wasserstoff",
+  "Seguite il flusso"
+ ],
+ "Grid kWh / day": [
+  "Netzstrom kWh / Tag",
+  "kWh di rete / giorno"
+ ],
+ "Grid prices #% higher": [
+  "Netzpreise # % höher",
+  "Prezzi di rete più alti del # %"
+ ],
+ "Hour ": [
+  "Stunde ",
+  "Ora "
+ ],
+ "Hydrogen (kg)": [
+  "Wasserstoff (kg)",
+  "Idrogeno (kg)"
+ ],
+ "Hydrogen Valley": [
+  "=",
+  "="
+ ],
+ "Hydrogen Valley | Illustrative dispatch": [
+  "Hydrogen Valley | Beispiel für einen Betriebsplan",
+  "Hydrogen Valley | Esempio di piano di esercizio"
+ ],
+ "Hydrogen Valley · illustrative research": [
+  "Hydrogen Valley · Beispielstudie",
+  "Hydrogen Valley · studio di esempio"
+ ],
+ "Hydrogen Valley,": [
+  "Hydrogen Valley,",
+  "Hydrogen Valley,"
+ ],
+ "Hydrogen demand served": [
+  "Gedeckter Wasserstoffbedarf",
+  "Domanda di idrogeno coperta"
+ ],
+ "Illustrative day · excludes capital": [
+  "Beispieltag · ohne Investition",
+  "Giorno di esempio · senza investimento"
+ ],
+ "Infeasible": [
+  "Nicht lösbar",
+  "Non risolvibile"
+ ],
+ "Interactive · # hours": [
+  "Interaktiv · # Stunden",
+  "Interattivo · # ore"
+ ],
+ "Launch Binder ↗": [
+  "In Binder starten ↗",
+  "Avvia Binder ↗"
+ ],
+ "MIT license": [
+  "MIT-Lizenz",
+  "licenza MIT"
+ ],
+ "Methods": [
+  "Methoden",
+  "Metodi"
+ ],
+ "Modeled operating cost": [
+  "Betriebskosten im Modell",
+  "Costo di esercizio nel modello"
+ ],
+ "No renewable supply": [
+  "Kein erneuerbarer Strom",
+  "Senza rinnovabili"
+ ],
+ "ORCID": [
+  "=",
+  "="
+ ],
+ "One illustrative day": [
+  "Ein Beispieltag",
+  "Un giorno di esempio"
+ ],
+ "Open modeling · rail + bus": [
+  "Offenes Modell · Zug + Bus",
+  "Modello aperto · treno + bus"
+ ],
+ "Open the tutorial ↗": [
+  "Anleitung (Englisch) ↗",
+  "Tutorial (inglese) ↗"
+ ],
+ "Operating cost / day": [
+  "Betriebskosten / Tag",
+  "Costo di esercizio / giorno"
+ ],
+ "Original repository material is available under the": [
+  "Das eigene Material dieses Repositorys steht unter der",
+  "Il materiale originale del repository è disponibile con"
+ ],
+ "Page": [
+  "Seite",
+  "Pagina"
+ ],
+ "Page navigation": [
+  "Navigation der Seite",
+  "Navigazione della pagina"
+ ],
+ "Paper": [
+  "Arbeitspapier (Englisch)",
+  "Articolo (inglese)"
+ ],
+ "Pause": [
+  "Pause",
+  "Pausa"
+ ],
+ "Play": [
+  "Start",
+  "Avvia"
+ ],
+ "Production": [
+  "Erzeugung",
+  "Produzione"
+ ],
+ "Project links": [
+  "Links zum Projekt",
+  "Link del progetto"
+ ],
+ "Project status": [
+  "Stand des Projekts",
+  "Stato del progetto"
+ ],
+ "Python, NumPy, pandas, SciPy/HiGHS, Matplotlib, Plotly, Jupyter and Binder support the open workflow. GAMS and MATLAB are optional proprietary tools; the MATLAB Optimization Toolbox was unavailable during verification. The Simulink and Simscape products were not installed or used. See the repository for detailed validation limits.": [
+  "Python, NumPy, pandas, SciPy/HiGHS, Matplotlib, Plotly, Jupyter und Binder tragen den offenen Ablauf. GAMS und MATLAB sind optionale kommerzielle Programme; die MATLAB Optimization Toolbox stand bei der Prüfung nicht zur Verfügung. Simulink und Simscape wurden nicht installiert oder benutzt. Die genauen Grenzen der Prüfung stehen im Repository.",
+  "Python, NumPy, pandas, SciPy/HiGHS, Matplotlib, Plotly, Jupyter e Binder sostengono il lavoro aperto. GAMS e MATLAB sono programmi commerciali facoltativi; la MATLAB Optimization Toolbox non era disponibile durante la verifica. Simulink e Simscape non sono stati installati né usati. I limiti precisi della verifica sono nel repository."
+ ],
+ "Read the draft paper ↗": [
+  "Entwurf des Papiers (Englisch) ↗",
+  "Bozza dell'articolo (inglese) ↗"
+ ],
+ "Renewable electricity used": [
+  "Genutzter erneuerbarer Strom",
+  "Elettricità rinnovabile usata"
+ ],
+ "Scenarios": [
+  "Fälle",
+  "Casi"
+ ],
+ "Synthetic example:": [
+  "Erfundenes Beispiel:",
+  "Esempio inventato:"
+ ],
+ "Tests": [
+  "Tests",
+  "Test"
+ ],
+ "Tools and methods": [
+  "Werkzeuge und Methoden",
+  "Strumenti e metodi"
+ ],
+ "Transparent assumptions. Reproducible code. Room to explore.": [
+  "Offene Annahmen. Nachrechenbarer Code. Platz zum Ausprobieren.",
+  "Ipotesi trasparenti. Codice riproducibile. Spazio per provare."
+ ],
+ "Use Play or the hour slider to explore baseline demand, production, and end-of-hour storage.": [
+  "Mit Start oder dem Stundenregler sehen Sie Bedarf, Erzeugung und Speicherstand am Ende jeder Stunde.",
+  "Con Avvia o il cursore delle ore vedete domanda, produzione e scorta alla fine di ogni ora."
+ ],
+ "Used for hydrogen production": [
+  "Für die Wasserstofferzeugung",
+  "Per produrre idrogeno"
+ ],
+ "View project on GitHub ↗": [
+  "Projekt auf GitHub ansehen ↗",
+  "Vedi il progetto su GitHub ↗"
+ ],
+ "Zero storage": [
+  "Kein Speicher",
+  "Nessuno stoccaggio"
+ ],
+ "Zero storage is infeasible because peak hourly demand exceeds production capacity.": [
+  "Ohne Speicher gibt es keine Lösung, weil der höchste Stundenbedarf über der Erzeugungsleistung liegt.",
+  "Senza stoccaggio non c'è soluzione, perché la domanda oraria massima supera la capacità di produzione."
+ ],
+ "and": [
+  "und",
+  "e"
+ ],
+ "build check ↗": [
+  "wird automatisch geprüft ↗",
+  "controllo automatico ↗"
+ ],
+ "citation metadata": [
+  "Angaben zum Zitieren",
+  "dati per la citazione"
+ ],
+ "draft ↗": [
+  "Entwurf ↗",
+  "bozza ↗"
+ ],
+ "hour by hour.": [
+  "Stunde für Stunde.",
+  "ora per ora."
+ ],
+ "included ↗": [
+  "enthalten ↗",
+  "inclusi ↗"
+ ],
+ "not assigned": [
+  "nicht vergeben",
+  "non assegnato"
+ ],
+ "not measured Italian data, an investment recommendation, or an empirically validated design.": [
+  "keine gemessenen Daten aus Italien, keine Empfehlung für Investitionen und keine mit Messungen geprüfte Planung.",
+  "non sono dati misurati in Italia, né una raccomandazione di investimento, né un progetto verificato con misure."
+ ],
+ "paper references": [
+  "Quellen des Papiers",
+  "riferimenti dell'articolo"
+ ],
+ "this project ↗": [
+  "dieses Projekt ↗",
+  "questo progetto ↗"
+ ]
+}
