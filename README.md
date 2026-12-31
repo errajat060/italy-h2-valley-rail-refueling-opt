@@ -8,7 +8,11 @@
 
 <a href="https://errajat060.github.io/energy-modelling-projects/#watch-italy-h2-valley-rail-refueling-opt"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/italy-h2-valley-rail-refueling-opt.svg" width="560" alt="Moving drawing. The electrolyzer fills the tank all day. A train arrives and the tank empties quickly. The peak hour needs 35 kg, the plant makes 30. Then a bus comes. Without a tank this day would not work. The data are invented."></a>
 
-**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-italy-h2-valley-rail-refueling-opt)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-italy-h2-valley-rail-refueling-opt)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
+
+**A real project on this topic:** [H2iseO and TH2ICINO in northern Italy](https://errajat060.github.io/energy-modelling-projects/hub/#case-lombardy). It belongs to other companies. My case study has the published facts, sources and one calculation.
+
+**Solver check:** on 31 December 2026 I solved the GAMS model with the numbers of the published day again with CPLEX, HiGHS, CBC, SoPlex, CONOPT and IPOPT. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Tests](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml)
