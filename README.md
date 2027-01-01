@@ -20,6 +20,7 @@
 [![Tests](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/italy-h2-valley-rail-refueling-opt/actions/workflows/tests.yml)
 [![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/italy-h2-valley-rail-refueling-opt/)
 [![ORCID: 0009-0009-8115-8099](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
+[![Portfolio](https://errajat060.github.io/energy-modelling-projects/badge.svg)](https://errajat060.github.io/energy-modelling-projects/)
 [![Binder: launch notebook](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/errajat060/italy-h2-valley-rail-refueling-opt/main?urlpath=lab%2Ftree%2Findex.ipynb)
 [![Python: 3.11 on Binder](https://img.shields.io/badge/Binder%20Python-3.11-blue.svg)](runtime.txt)
 [![Model: linear program](https://img.shields.io/badge/model-linear%20program-teal.svg)](src/solve_dispatch.py)
